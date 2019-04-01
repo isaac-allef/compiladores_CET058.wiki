@@ -8,8 +8,8 @@ INTEIRO var_inteiro1 RECEBE 10
 INTEIRO var_inteiro2 RECEBE 9
 FLUTUANTE var_flutuante RECEBE 10.5
 DOBRADO var_dobrado RECEBE 1000.7
-LETRA var_letra RECEBE “a”
-LETRAS var_letras RECEBE “aaa”
+LETRA var_letra RECEBE 'a'
+LETRAS var_letras RECEBE "aaa"
 INTEIRO contador RECEBE 0
 
 
