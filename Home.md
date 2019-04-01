@@ -15,7 +15,7 @@ INTEIRO contador RECEBE 0
 
 FUNCAO VOLTA INTEIRO maior (INTEIRO int1, INTEIRO int2)
 SE int1 MAIOR int2
-		IMPRIMA ( int1 )
+	IMPRIMA ( int1 )
 SENAO
 	IMPRIMA ( int2 )
 VOLTE 0
