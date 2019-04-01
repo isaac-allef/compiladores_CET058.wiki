@@ -1,4 +1,4 @@
-Welcome to the compiladores_CET058 wiki!
+```Welcome to the compiladores_CET058 wiki!
 
 Compiladores
 
@@ -23,3 +23,4 @@ VOLTE 0
 ENQUANTO contador MENOR IGUAL 10
 	IMPRIMA(contador)
 	contador RECEBE contador MAIS 1
+```
