@@ -16,11 +16,11 @@ INTEIRO contador RECEBE 0
 
 
 INTEIRO menor (INTEIRO int1, INTEIRO int2)
-SE int1 MENOR int2
+	SE int1 MENOR int2
 		BOTE NA TELA ( int1 )
-SE DER MERDA
-	BOTE NA TELA ( int2 )
-TOME DE VOLTA 0
+	SE DER MERDA
+		BOTE NA TELA ( int2 )
+	TOME DE VOLTA 0
 
 ENQUANTO contador MENOR IGUAL 10
 	menor (contador, 10)
