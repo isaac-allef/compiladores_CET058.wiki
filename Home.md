@@ -1,9 +1,11 @@
-```Welcome to the compiladores_CET058 wiki!
 
-Compiladores
+# Compiladores
 
-Linguagem
+## Linguagem
 
+<p>Nossa linguagem utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minusculas. Ela é baseada em indentação, os comandos são em português, utilizando o mínimo de caracteres especiais.<p>
+
+```
 INTEIRO var_inteiro1 RECEBE 10
 INTEIRO var_inteiro2 RECEBE 9
 FLUTUANTE var_flutuante RECEBE 10.5
