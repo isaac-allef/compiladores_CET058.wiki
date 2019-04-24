@@ -52,6 +52,26 @@ INTEIRO <nome da função>(<argumento 1>, <argumento 2>, ...){
 }
 ```
 
+
+## Print
+
+```
+BOTE NA TELA ( <valor à ser exibido> )
+```
+
+## Declaração De Vetor
+
+```
+<tipo do vetor> VETOR <nome do vetor> RECEBE [<valor 1>, <valor 2>, ...]
+```
+
+
+## Utilização Do Vetor
+
+```
+<nome do vetor>[<índice>]
+```
+
 ## Exemplo
 
 ```
