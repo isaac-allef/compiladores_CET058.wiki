@@ -7,13 +7,13 @@
 
 ## Tipos Reconhecidos Pela Linguagem
 
-```
-inteiro = INTEIRO
-float = BARRIL
-double = BARRIL DOBRADO
-char = MIGUEZIN
-string = MIGUE
-```
+| Tables        | Are           |
+| ------------- |:-------------:|
+| inteiro      | INTEIRO |
+| float      | BARRIL      |
+| double | BARRIL DOBRADO      |
+| char | MIGUEZIN      | 
+| string | MIGUE      | 
 
 ## Declaração de Variáveis
 
