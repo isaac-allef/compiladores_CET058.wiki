@@ -1,10 +1,58 @@
 
 # Compiladores
 
-## Linguagem
+## Descrição
 
 <p>C-Baiano é uma linguagem de programação simples que se baseia em duas linguagens. A primeira é a linguagem C, herdando assim uma estrutura conhecida pela maioria dos programadores, como o uso de chaves para delimitar o escopo de funções e o uso de parênteses para colocar os argumentos de funções. A segunda linguagem é a SQL, tendo assim características mais próximas do português assim como o SQl se parece com o inglês. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minúsculas exceto as strings, os comandos são em português, utilizando o mínimo de caracteres especiais.<p>
 
+## Tipos Reconhecidos Pela Linguagem
+
+```
+inteiro = INTEIRO
+float = BARRIL
+double = BARRIL DOBRADO
+char = MIGUEZIN
+string = MIGUE
+```
+
+## Declaração de Variáveis
+
+```
+INTEIRO var_inteiro1 RECEBE 10
+BARRIL var_flutuante RECEBE 10.5b
+BARRIL DOBRADO var_dobrado RECEBE 1000.7d
+MIGUEZIN var_letra RECEBE 'a'
+MIGUE var_letras RECEBE "aaa"
+```
+
+## Estrutura Condicional 
+
+```
+SE <condição>{
+	<faz>
+}SE DER MERDA{
+	<faz>
+}
+```
+
+## Estrutura De Repetição
+
+```
+ENQUANTO <condição>{
+    <faz>
+}
+```
+
+## Função
+
+```
+INTEIRO <nome da função>(<argumento 1>, <argumento 2>, ...){
+	<faz>
+	TOME DE VOLTA <valor de retorno>
+}
+```
+
+## Exemplo
 
 ```
 INTEIRO var_inteiro1 RECEBE 10
