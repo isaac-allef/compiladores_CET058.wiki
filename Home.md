@@ -3,7 +3,7 @@
 
 ## Descrição
 
-<p>C-Baiano é uma linguagem de programação simples que se baseia em duas linguagens. A primeira é a linguagem C, herdando assim uma estrutura conhecida pela maioria dos programadores, como o uso de chaves para delimitar o escopo de funções e o uso de parênteses para colocar os argumentos de funções. A segunda linguagem é a SQL, tendo assim características mais próximas do português assim como o SQl se parece com o inglês. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minúsculas exceto as strings, os comandos são em português, utilizando o mínimo de caracteres especiais.<p>
+<p>C-Baiano é uma linguagem de programação simples e de fácil entendimento. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minúsculas, exceto as strings. As palavras reservadas são em português e suas cobinações são usadas de modo a parecer uma frase da lingua portuguesa, utilizando poucos caracteres especiais.<p>
 
 ## Tipos Reconhecidos Pela Linguagem
 
