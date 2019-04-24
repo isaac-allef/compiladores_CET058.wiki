@@ -3,26 +3,29 @@
 
 ## Linguagem
 
-<p>Nossa linguagem utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minusculas. Ela é baseada em indentação, os comandos são em português, utilizando o mínimo de caracteres especiais.<p>
+<p>C-Baiano é uma linguagem de programação simples que se baseia em duas linguagens. A primeira é a linguagem C, herdando assim uma estrutura conhecida pela maioria dos programadores, como o uso de chaves para delimitar o escopo de funções e o uso de parênteses para colocar os argumentos de funções. A segunda linguagem é a SQL, tendo assim caracteristicas mais próximas do postuguês assim como o SQl se parece com o inglês. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minusculas, os comandos são em português, utilizando o mínimo de caracteres especiais.<p>
 
 ```
 INTEIRO var_inteiro1 RECEBE 10
 INTEIRO var_inteiro2 RECEBE 9
-BARRIL var_flutuante RECEBE 10.5
-BARRIL DOBRADO var_dobrado RECEBE 1000.7
+BARRIL var_flutuante RECEBE 10.5b
+BARRIL DOBRADO var_dobrado RECEBE 1000.7d
 MIGUEZIN var_letra RECEBE 'a'
 MIGUE var_letras RECEBE "aaa"
 INTEIRO contador RECEBE 0
 
+INTEIRO VETOR numeros RECEBE [0,1,2,3,4,5,6,7,8,9]
 
-INTEIRO menor (INTEIRO int1, INTEIRO int2)
-	SE int1 MENOR int2
+INTEIRO menor (INTEIRO int1, INTEIRO int2){
+	SE int1 MENOR int2{
 		BOTE NA TELA ( int1 )
-	SE DER MERDA
+	}SE DER MERDA{
 		BOTE NA TELA ( int2 )
+	}
 	TOME DE VOLTA 0
-
-ENQUANTO contador MENOR IGUAL 10
-	menor (contador, 10)
+}
+ENQUANTO contador MENOR IGUAL 10{
+	menor (numeros[contador], 5)
 	contador RECEBE contador MAIS 1
+}
 ```
