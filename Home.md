@@ -7,6 +7,8 @@
 
 ## Tipos Reconhecidos Pela Linguagem
 
+A tabela a baixo mostra os tipos em C-Baiano e suas equivalências em C.
+
 | C        | C-Baiano           |
 | ------------- |:-------------:|
 | inteiro      | INTEIRO |
@@ -25,7 +27,9 @@ MIGUEZIN var_letra RECEBE 'a'
 MIGUE var_letras RECEBE "aaa"
 ```
 
-## Expressões Aritiméticas
+## Operadores Aritiméticos
+
+A tabela a baixo mostra os operadores aritiméticos em C-Baiano e suas equivalências em C.
 
 |C|C-Baiano|
 | ------------- | ------------- |
@@ -81,7 +85,9 @@ BOTE NA TELA ( <valor à ser exibido> )
 <nome do vetor>[<índice>]
 ```
 
-## Expressões Relacionais
+## Operadores Relacionais
+
+A tabela a baixo mostra os operadores relacionais em C-Baiano e suas equivalências em C.
 
 |C|C-Baiano|
 | ------------- | ------------- |
@@ -92,7 +98,9 @@ BOTE NA TELA ( <valor à ser exibido> )
 | == | IGUAL |
 | != | DIFERENTE |
 
-## Expressões Lógicas
+## Operadores Lógicos
+
+A tabela a baixo mostra os operadores lógicos em C-Baiano e suas equivalências em C.
 
 |C|C-Baiano|
 | ------------- | ------------- |
