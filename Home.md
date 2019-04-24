@@ -25,7 +25,9 @@ INTEIRO menor (INTEIRO int1, INTEIRO int2){
 	TOME DE VOLTA 0
 }
 ENQUANTO contador MENOR IGUAL 10{
-	menor (numeros[contador], 5)
+	SE numeros[contador] IGUAL 5{
+		BOTE NA TELA ( numeros[contador] )
+	}
 	contador RECEBE contador MAIS 1
 }
 ```
