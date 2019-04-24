@@ -3,7 +3,7 @@
 
 ## Descrição
 
-<p>C-Baiano é uma linguagem de programação simples e de fácil entendimento. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minúsculas, exceto as strings. As palavras reservadas são em português e suas cobinações são usadas de modo a parecer uma frase da lingua portuguesa, utilizando poucos caracteres especiais.<p>
+<p>C-Baiano é uma linguagem de programação simples e de fácil entendimento. Ela utiliza letras maiúsculas para palavras reservadas e o restante obrigatoriamente minúsculas, exceto as strings. As palavras reservadas são em português e suas combinações são usadas de modo a parecer uma frase da língua portuguesa, utilizando poucos caracteres especiais.<p>
 
 ## Tipos Reconhecidos Pela Linguagem
 
