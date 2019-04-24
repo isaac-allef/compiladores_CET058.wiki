@@ -25,6 +25,15 @@ MIGUEZIN var_letra RECEBE 'a'
 MIGUE var_letras RECEBE "aaa"
 ```
 
+## Expressões Aritiméticas
+
+|C|C-Baiano|
+| ------------- | ------------- |
+| + | MAIS |
+| - | MENOS |
+| * | VEZES |
+| / | DIVIDIDO |
+
 ## Estrutura Condicional 
 
 ```
@@ -71,6 +80,25 @@ BOTE NA TELA ( <valor à ser exibido> )
 ```
 <nome do vetor>[<índice>]
 ```
+
+## Expressões Relacionais
+
+|C|C-Baiano|
+| ------------- | ------------- |
+| < | MENOR |
+| > | MAIOR |
+| <= | MENOR IGUAL |
+| >= | MAIOR IGUAL |
+| == | IGUAL |
+| != | DIFERENTE |
+
+## Expressões Lógicas
+
+|C|C-Baiano|
+| ------------- | ------------- |
+| && | E |
+| \|\| | OU |
+| ! | NAO |
 
 ## Exemplo
 
