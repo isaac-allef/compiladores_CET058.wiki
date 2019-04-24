@@ -7,7 +7,7 @@
 
 ## Tipos Reconhecidos Pela Linguagem
 
-| Tables        | Are           |
+| C        | C-Baiano           |
 | ------------- |:-------------:|
 | inteiro      | INTEIRO |
 | float      | BARRIL      |
