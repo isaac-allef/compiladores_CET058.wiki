@@ -131,7 +131,7 @@ ENQUANTO contador MENOR IGUAL 10{
 ```
 
 # Primeira Parte
-<p>Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera altomaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.<p>
+<p>Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera automaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.<p>
 
 Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para a linguagem descrita a cima:
 - VETOR
@@ -176,14 +176,14 @@ Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para
 # Segunda Parte
 <p>Na segunda parte do projeto, foi adicionada a ferramenta Bison, que é uma ferramenta capaz de gerar um analisador sintático em linguagens C, C++ e Java. Foram utilizados os tokens gerados pelo Flex como entrada para a análise sintática.<p>
 
-Nessa fase do projeto foi gerada uma arvore analisadora para:
+Nessa fase do projeto foi gerada uma árvore analisadora para:
 1. Expressões matemáticas
 2. Criação de variáveis
 3. Atribuição de variáveis
 4. Condicional SE
 5. Condicionais SE encadeados
 
-## Exemplos de Entrada e Saida
+## Exemplos de Entrada e Saída
 A saída do Bison deve ser colocada no site <a>http://etetoolkit.org/treeview/<a> para visualisação da árvore.
 - Entradas
   1. 2 MAIS 10 DIVIDIDO 2 MENOS 3 VEZES 3
@@ -192,7 +192,7 @@ A saída do Bison deve ser colocada no site <a>http://etetoolkit.org/treeview/<a
   4. SE 10 MAIOR 9 { INTEIRO var RECEBE var2 }
   5. SE 10 MAIOR 9 { SE 1 MENOR 2 { INTEIRO var RECEBE var2 } }
 
-- Saidas
+- Saídas
   1. ((2,MAIS,(10,DIVIDIDO,2)),MENOS,(3,VEZES,3))
   2. (INTEIRO,var)
   3. (INTEIRO,(var,RECEBE,n))
