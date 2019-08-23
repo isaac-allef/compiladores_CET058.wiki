@@ -129,3 +129,48 @@ ENQUANTO contador MENOR IGUAL 10{
 	contador RECEBE contador MAIS 1
 }
 ```
+
+#Primeira Parte
+Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera altomaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.
+
+Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para a linguagem descrita a cima:
+VETOR
+INT
+FLOAT
+DOUBLE
+CHAR
+STRING
+IF
+ELSE
+WHILE
+ATRIBUICAO
+MENOR
+MAIOR
+MENOR_IGUAL
+MAIOR_IGUAL
+IGUAL
+DIFERENTE
+MAIS
+MENOS
+VEZES
+DIVIDIDO
+RETURN
+PRINT
+VALOR_STRING
+VALOR_CHAR
+identificador
+VALOR_FLOAT
+VALOR_DOUBLE
+VALOR_INT
+ABRE_PARENTESES
+FECHA_PARENTESES
+ABRE_CHAVE
+FECHA_CHAVE
+VIRGULA
+ABRE_COLCHETE
+FECHA_COLCHETE
+E
+OU
+NAO
+
+#Segunda Parte
