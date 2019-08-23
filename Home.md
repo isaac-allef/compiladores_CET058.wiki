@@ -134,9 +134,9 @@ ENQUANTO contador MENOR IGUAL 10{
 Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera altomaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.
 
 Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para a linguagem descrita a cima:
-VETOR
-INT
-FLOAT
+<p>VETOR<p>
+<p>INT<p>
+<p>FLOAT<p>
 DOUBLE
 CHAR
 STRING
