@@ -131,7 +131,7 @@ ENQUANTO contador MENOR IGUAL 10{
 ```
 
 # Primeira Parte
-Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera altomaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.
+<p>Na primeira parte do projeto, foi feito um analisador léxico utilizando o flex, que é uma ferramenta que gera altomaticamente analisadores léxicos, facilitando a geração de tokens. É um programa todo desenvolvido em linguagem C e é uma versão aprimorada do Lex.<p>
 
 Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para a linguagem descrita a cima:
 - VETOR
@@ -174,3 +174,11 @@ Nessa fase do projeto, o analisador léxico identificou os seguintes tokens para
 - NAO
 
 # Segunda Parte
+<p>Na segunda parte do projeto, foi adicionada a ferramenta Bison, que é uma ferramenta capaz de gerar um analisador sintático em linguagens C, C++ e Java. Foram utilizados os tokens gerados pelo Flex como entrada para a análise sintática.<p>
+
+Nessa fase do projeto foi gerada uma arvore analisadora para:
+- Expressões matemáticas
+- Criação de variáveis
+- Atribuição de variáveis
+- Condicional SE
+- Condicionais SE encadeados
