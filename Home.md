@@ -184,13 +184,13 @@ Nessa fase do projeto foi gerada uma arvore analisadora para:
 - Condicionais SE encadeados
 
 ## Exemplos de Entrada e Saida
-<p>A saída do Bison deve ser colocada no site <a>http://etetoolkit.org/treeview/<a> para visualisação da árvore.<p>
+A saída do Bison deve ser colocada no site <a>http://etetoolkit.org/treeview/<a> para visualisação da árvore.
 - Entradas
   1. 2 MAIS 10 DIVIDIDO 2 MENOS 3 VEZES 3
   2. INTEIRO var
   3. SE 10 MAIOR 9 { INTEIRO var RECEBE var2 }
   4. SE 10 MAIOR 9 { SE 1 MENOR 2 { INTEIRO var RECEBE var2 } }
-  5. INTEIRO var RECEBE n
+  5. INTEIRO var RECEBE n 
 
 - Saidas
   1. ((2,MAIS,(10,DIVIDIDO,2)),MENOS,(3,VEZES,3))
