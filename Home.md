@@ -182,3 +182,10 @@ Nessa fase do projeto foi gerada uma arvore analisadora para:
 - Atribuição de variáveis
 - Condicional SE
 - Condicionais SE encadeados
+
+## Exemplos de Entrada e Saida
+- Entradas
+  - 2 MAIS 10 DIVIDIDO 2 MENOS 3 VEZES 3
+
+- Saidas
+  - ((2,MAIS,(10,DIVIDIDO,2)),MENOS,(3,VEZES,3))
